@@ -3,3 +3,5 @@ __pycache__/
 .pytest_cache/
 *.clean.docx
 *.clean.pdf
+dist/
+build/
