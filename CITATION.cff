@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Esmond Metadata Cleaner"
+version: 1.0.0
+date-released: 2026-12-07
+doi: 10.5281/zenodo.24929785
+license: MIT
+url: "https://www.esmondreview.com"
+repository-code: "https://github.com/esmond-ai/esmond-metadata-cleaner"
+authors:
+  - name: "Esmond"

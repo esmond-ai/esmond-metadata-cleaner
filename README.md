@@ -1,5 +1,7 @@
 # Esmond Metadata Cleaner
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24929785.svg)](https://doi.org/10.5281/zenodo.24929785)
+
 Remove your name, your institution and the editing history from a `.docx` or `.pdf` file before you share it.
 
 When you save a thesis or paper, Word and most PDF tools store hidden data in the file: who wrote it, who edited it last, the company or university licence, the names on comments and tracked changes. Anyone who receives the file can read it. This small tool writes a clean copy, on your own computer. Nothing is uploaded.
